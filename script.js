@@ -98,6 +98,16 @@ function render() {
   renderCart();
 }
 
+// Dùng một bộ ảnh riêng cho từng khối nội dung để trang chủ không bị lặp hình.
+function refreshVietnameseEditorialImages() {
+  document.querySelector(".editorial > img").src = "assets/sac-viet/editorial-hoi-an.png";
+  document.querySelector(".look > img").src = "assets/sac-viet/lookbook-hue.png";
+  const journalImages = ["assets/sac-viet/ao-dai-ho-sen.png", "assets/sac-viet/nghe-nhan-lua.png", "assets/sac-viet/tui-luc-binh.png"];
+  document.querySelectorAll(".journal-grid img").forEach((image, index) => { image.src = journalImages[index]; });
+  const videoImages = ["https://3.bp.blogspot.com/-N5r6Hlq-ew8/VSaDdQuumlI/AAAAAAAAAbQ/jd58I4AsFuk/s1600/AO%2BDAI%2BGAM%2BXANH%2BDA%2BTROI.jpg", "https://inboundvietnam.com/files/images/Choi-o-dau/Vietnamese%20Traditional%20Costumes%20%284%29.jpg", "https://store.bbcosplay.com/news/2023/01/10/van-hoa-mac-cua-dan-ong-viet4.jpg", "https://fromvietnam.com.vn/uploads/plugin/product_items/556/1558580913-416750523-600.jpg"];
+  document.querySelectorAll(".tiktok-video img").forEach((image, index) => { image.src = videoImages[index]; });
+}
+
 // Xử lý toàn bộ thao tác click bằng event delegation để cả sản phẩm render mới vẫn hoạt động.
 document.addEventListener("click", (event) => {
   const target = event.target.closest("button");
@@ -155,6 +165,9 @@ document.querySelector("#cart-backdrop").addEventListener("click", () => setStat
 
 // Cập nhật năm ở footer trước lần render đầu tiên của trang.
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+// Thay các ảnh trùng lặp bằng bộ ảnh SẮC VIỆT riêng cho từng khu vực.
+refreshVietnameseEditorialImages();
 
 // Render trạng thái khởi tạo ngay khi tải trang.
 render();
