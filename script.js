@@ -147,6 +147,9 @@ document.querySelector("#home-sort").addEventListener("change", (event) => setSt
 // Bật hoặc tắt điều kiện chỉ hiển thị sản phẩm còn hàng.
 document.querySelector("#home-stock").addEventListener("change", (event) => setState({ inStockOnly: event.target.checked }));
 
+// Cho phép bốn thẻ danh mục Việt Nam lọc đúng sản phẩm tương ứng trên trang chủ.
+document.querySelectorAll("[data-home-category]").forEach((link) => link.addEventListener("click", () => setState({ category: link.dataset.homeCategory })));
+
 // Đóng panel khi người dùng bấm vào lớp nền tối bên ngoài giỏ hàng.
 document.querySelector("#cart-backdrop").addEventListener("click", () => setState({ showCart: false }));
 
