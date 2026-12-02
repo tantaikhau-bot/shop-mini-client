@@ -20,8 +20,11 @@ function loadCart() {
   return savedItems.map((item) => ({ product: products.find((product) => product.id === item.id), quantity: item.quantity })).filter((item) => item.product);
 }
 
+// Đọc từ khóa từ URL để tìm kiếm ở trang con có thể chuyển người dùng về đúng kết quả trang chủ.
+const queryKeyword = new URLSearchParams(window.location.search).get("q") || "";
+
 // Gom toàn bộ trạng thái tương tác ở một nơi, tương đương các useState trong yêu cầu Lab 3.
-let state = { cart: loadCart(), keyword: "", category: "", maxPrice: "", sort: "", inStockOnly: false, showCart: false };
+let state = { cart: loadCart(), keyword: queryKeyword, category: "", maxPrice: "", sort: "", inStockOnly: false, showCart: false };
 
 // Lưu phiên bản rút gọn của giỏ hàng để các trang tĩnh khác cũng có thể đọc được.
 function saveCart(cart) {
