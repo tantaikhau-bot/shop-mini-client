@@ -66,6 +66,8 @@ function renderLowStock() {
 // Đồng bộ giá trị các control để chúng là controlled inputs như yêu cầu bài lab.
 function renderControls() {
   document.querySelector("#home-search").value = state.keyword;
+  // Đồng bộ ô tìm kiếm nhỏ ở header với ô lọc lớn ở phần sản phẩm.
+  document.querySelector("#header-search").value = state.keyword;
   document.querySelector("#home-price").value = state.maxPrice;
   document.querySelector("#home-sort").value = state.sort;
   document.querySelector("#home-stock").checked = state.inStockOnly;
@@ -124,6 +126,14 @@ document.addEventListener("click", (event) => {
 
 // Cập nhật keyword ngay khi người dùng gõ để danh sách tìm kiếm phản hồi tức thời.
 document.querySelector("#home-search").addEventListener("input", (event) => setState({ keyword: event.target.value }));
+
+// Cho phép tìm trực tiếp từ ô ở góc phải và áp dụng cùng một keyword của state.
+document.querySelector("#header-search").addEventListener("input", (event) => setState({ keyword: event.target.value }));
+
+// Khi nhấn Enter tại ô header, đưa người dùng đến kết quả đã được lọc.
+document.querySelector("#header-search").addEventListener("keydown", (event) => {
+  if (event.key === "Enter") document.querySelector("#products").scrollIntoView({ behavior: "smooth" });
+});
 
 // Cập nhật mức giá tối đa đã chọn trong bộ lọc.
 document.querySelector("#home-price").addEventListener("change", (event) => setState({ maxPrice: event.target.value }));

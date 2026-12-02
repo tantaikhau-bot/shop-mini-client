@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="LUNORA - thời trang thanh lịch cho phong cách hiện đại." />
-    <title>LUNORA | Thời trang thanh lịch</title>
+    <meta name="description" content="SẮC VIỆT - thời trang hiện đại mang dấu ấn Việt Nam." />
+    <title>SẮC VIỆT | Thời trang mang dấu ấn Việt</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
@@ -14,13 +14,13 @@
   <body>
     <div class="announcement">← <span>Giao hàng miễn phí cho đơn từ 1.000.000đ</span><span>BST Thu Đông đã có mặt</span><span>Ưu đãi đến 30% một số sản phẩm</span> →</div>
     <header class="header"><div class="nav-wrap">
-      <a class="brand" href="index.html">LUNORA</a>
+      <a class="brand" href="index.html">SẮC VIỆT</a>
       <nav class="nav"><a class="active" href="index.html">Trang chủ</a><a href="arrivals.html">Mới về</a><a href="women.html">Nữ⌄</a><a href="men.html">Nam⌄</a><a href="collections.html">Bộ sưu tập⌄</a><a class="sale" href="sale.html">Sale</a></nav>
-      <div class="header-actions"><label class="search">⌕<input aria-label="Tìm sản phẩm" placeholder="Tìm kiếm sản phẩm..." /></label><a class="account-link" href="favorites.html" aria-label="Yêu thích">♡</a><button class="bag cart-toggle" id="cart-toggle" type="button" aria-label="Mở giỏ hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Zm4 0V6a3 3 0 0 1 6 0v2"/></svg><b id="cart-count">0</b></button></div>
+      <div class="header-actions"><label class="search">⌕<input id="header-search" aria-label="Tìm sản phẩm" placeholder="Tìm sản phẩm..." /></label><a class="account-link" href="favorites.html" aria-label="Yêu thích">♡</a><button class="bag cart-toggle" id="cart-toggle" type="button" aria-label="Mở giỏ hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Zm4 0V6a3 3 0 0 1 6 0v2"/></svg><b id="cart-count">0</b></button></div>
     </div></header>
 
     <main id="top">
-      <section class="hero"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1500&q=90" alt="Người mẫu mặc blazer trắng" /><div class="hero-copy"><p class="kicker">LUNORA</p><h1>NEW SEASON<br />COLLECTION</h1><p>Thiết kế vượt thời gian, đường nét hiện đại và những món đồ tinh tế cho một mùa mới đầy phong cách.</p><div><a class="dark-btn" href="#products">Mua ngay&nbsp; →</a><a class="outline-btn" href="#collections">Khám phá lookbook</a></div><div class="dots"><b></b><i></i><i></i></div></div></section>
+      <section class="hero"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1500&q=90" alt="Người mẫu mặc blazer trắng" /><div class="hero-copy"><p class="kicker">SẮC VIỆT · DẤU ẤN ĐƯƠNG ĐẠI</p><h1>CHẠM NÉT<br />VIỆT NAM</h1><p>Những thiết kế hiện đại mang cảm hứng từ sắc màu, chất liệu và nhịp sống Việt Nam.</p><div><a class="dark-btn" href="#products">Khám phá ngay&nbsp; →</a><a class="outline-btn" href="#collections">Xem bộ sưu tập</a></div><div class="dots"><b></b><i></i><i></i></div></div></section>
 
       <section class="category-strip" id="collections"><a id="women" class="category-card" href="#products"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Thời trang nữ"/><span>Women<br /><b>→</b></span></a><a id="men" class="category-card" href="#products"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Thời trang nam"/><span>Men<br /><b>→</b></span></a><a class="category-card" href="#products"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80" alt="Phụ kiện thời trang"/><span>Accessories<br /><b>→</b></span></a><a class="category-card" href="#products"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=80" alt="Hàng mới về"/><span>New Arrivals<br /><b>→</b></span></a></section>
 
@@ -39,7 +39,7 @@
     </main>
     <div class="cart-backdrop" id="cart-backdrop"></div>
     <aside class="cart-panel" id="cart-panel" aria-label="Giỏ hàng" aria-hidden="true"><div class="cart-head"><div><p class="kicker">MY BAG</p><h2>Giỏ hàng</h2></div><button class="icon-btn" id="cart-close" type="button" aria-label="Đóng giỏ hàng">×</button></div><div class="cart-panel-body" id="cart-panel-body"></div><div class="cart-total"><span>Tổng cộng</span><strong id="cart-total">0 đ</strong></div></aside>
-    <footer><div class="footer-top wrap"><div><a class="brand" href="#top">LUNORA</a><p>Thời trang hiện đại cho phong cách sống tinh tế. Những thiết kế bạn sẽ muốn mặc mỗi ngày.</p></div><div><b>Về LUNORA</b><a>Our Story</a><a>Tuyển dụng</a><a>Liên hệ</a></div><div><b>Hỗ trợ khách hàng</b><a>Hướng dẫn mua hàng</a><a>Đổi trả</a><a>Chính sách bảo mật</a></div><div><b>Newsletter</b><p>Nhận thông tin sản phẩm mới và ưu đãi độc quyền.</p><label><input placeholder="Nhập email của bạn"/><button>→</button></label></div></div><div class="footer-bottom wrap">© <span id="year"></span> LUNORA. All Rights Reserved. <span>Vietnamese　|　VND (₫)</span></div></footer>
+    <footer><div class="footer-top wrap"><div><a class="brand" href="#top">SẮC VIỆT</a><p>Thời trang hiện đại cho phong cách sống tinh tế. Những thiết kế bạn sẽ muốn mặc mỗi ngày.</p></div><div><b>Về SẮC VIỆT</b><a>Câu chuyện thương hiệu</a><a>Tuyển dụng</a><a>Liên hệ</a></div><div><b>Hỗ trợ khách hàng</b><a>Hướng dẫn mua hàng</a><a>Đổi trả</a><a>Chính sách bảo mật</a></div><div><b>Nhận bản tin</b><p>Nhận thông tin sản phẩm mới và ưu đãi độc quyền.</p><label><input placeholder="Nhập email của bạn"/><button>→</button></label></div></div><div class="footer-bottom wrap">© <span id="year"></span> SẮC VIỆT. All Rights Reserved. <span>Tiếng Việt　|　VND (₫)</span></div></footer>
     <script src="utils.js"></script>
     <script src="script.js"></script>
   </body>
