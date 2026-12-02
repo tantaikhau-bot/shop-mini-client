@@ -3,12 +3,12 @@ const { filterProducts, formatPrice, addToCart, removeFromCart, updateQuantity, 
 
 // Khai báo dữ liệu sản phẩm của trang chủ; stock được dùng để giới hạn số lượng trong giỏ.
 const products = [
-  { id: 1, name: "Silk Relaxed Shirt", price: 890000, category: "Nữ", stock: 12, badge: "Mới", image: "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=600&q=85" },
-  { id: 2, name: "Tailored Blazer", price: 1890000, category: "Nữ", stock: 3, badge: "Best Seller", image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=85" },
-  { id: 3, name: "Merino Knit Polo", price: 1290000, category: "Nam", stock: 0, badge: "Mới", image: "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=600&q=85" },
-  { id: 4, name: "Ribbed Knit Sweater", price: 1190000, category: "Nữ", stock: 5, badge: "", image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=85" },
-  { id: 5, name: "Wool Overcoat", price: 2990000, category: "Nam", stock: 8, badge: "Best Seller", image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=85" },
-  { id: 6, name: "Signature Leather Bag", price: 1590000, category: "Phụ kiện", stock: 2, badge: "Mới", image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=85" }
+  { id: 1, name: "Áo dài lụa Hồng Hà", price: 890000, category: "Nữ", stock: 12, badge: "Mới", image: "https://images.unsplash.com/photo-1700548160116-5243e1bb36fa?auto=format&fit=crop&w=900&q=88" },
+  { id: 2, name: "Áo dài cách tân Ngọc", price: 1890000, category: "Nữ", stock: 3, badge: "Bán chạy", image: "https://lamia.com.vn/storage/so-mi/huy08894.jpg" },
+  { id: 3, name: "Áo dài nam Trường An", price: 1290000, category: "Nam", stock: 0, badge: "Mới", image: "https://images2.thanhnien.vn/528068263637045248/2024/10/30/suong-mai-3-1730271843395848987036.png" },
+  { id: 4, name: "Áo dài tơ Mây", price: 1190000, category: "Nữ", stock: 5, badge: "", image: "https://i.vietgiaitri.com/2024/10/31/ao-dai-cach-tan-phong-cach-moi-cua-phu-nu-hien-dai-706-7305699.webp" },
+  { id: 5, name: "Áo gấm Đông Sơn", price: 2990000, category: "Nam", stock: 8, badge: "Bán chạy", image: "https://images.unsplash.com/photo-1759671826682-3307bb98e68a?auto=format&fit=crop&w=900&q=88" },
+  { id: 6, name: "Túi lụa Hội An", price: 1590000, category: "Phụ kiện", stock: 2, badge: "Mới", image: "https://channel.mediacdn.vn/428462621602512896/2024/11/28/a4-1-17327704000771702090385.jpg" }
 ];
 
 // Dùng cùng khóa lưu với các trang khác để badge giỏ hàng luôn đồng bộ.
