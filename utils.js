@@ -31,7 +31,7 @@ window.ShopUtils = {
   // Cập nhật số lượng; số lượng bằng hoặc dưới 0 sẽ xóa sản phẩm.
   updateQuantity(cart, productId, quantity) {
     return quantity <= 0
-      ? this.removeFromCart(cart, productId)
+      ? cart.filter((item) => item.product.id !== productId)
       : cart.map((item) => item.product.id === productId ? { ...item, quantity } : item);
   },
   // Cộng tổng số lượng để hiển thị badge trên biểu tượng giỏ hàng.
