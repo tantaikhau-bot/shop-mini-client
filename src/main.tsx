@@ -4,4 +4,5 @@ import { BrowserRouter } from "react-router";
 import { CartProvider } from "./context/CartContext";
 import App from "./App";
 import "./App.css";
+import "./legacy.css";
 createRoot(document.getElementById("root")!).render(<StrictMode><BrowserRouter><CartProvider><App /></CartProvider></BrowserRouter></StrictMode>);

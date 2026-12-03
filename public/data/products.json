@@ -1,8 +1,8 @@
 [
   {"id":1,"name":"Áo dài đỏ Phố Hội","price":890000,"image":"/assets/sac-viet/ao-dai-ho-sen.png","category":"Nữ","stock":12,"description":"Áo dài đỏ thanh lịch lấy cảm hứng từ nhịp sống Phố Hội, chất liệu mềm nhẹ và phom dáng hiện đại."},
   {"id":2,"name":"Áo dài cách tân xanh ngọc","price":1890000,"image":"/assets/sac-viet/lookbook-hue.png","category":"Nữ","stock":3,"description":"Thiết kế cách tân màu xanh ngọc, phù hợp cho những dịp cần vẻ duyên dáng mà vẫn thoải mái."},
-  {"id":3,"name":"Áo dài nam xanh hoa văn","price":1290000,"image":"/assets/sac-viet/editorial-hoi-an.png","category":"Nam","stock":0,"description":"Áo dài nam tông xanh trầm với hoa văn lấy cảm hứng từ kiến trúc cổ Việt Nam."},
+  {"id":3,"name":"Áo dài nam xanh hoa văn","price":1290000,"image":"/assets/sac-viet/ao-dai-nam-xanh.png","category":"Nam","stock":6,"description":"Áo dài nam tông xanh trầm với hoa văn lấy cảm hứng từ kiến trúc cổ Việt Nam."},
   {"id":4,"name":"Áo dài đen tay voan","price":1190000,"image":"/assets/sac-viet/nghe-nhan-lua.png","category":"Nữ","stock":5,"description":"Phom áo dài đen tối giản kết hợp tay voan nhẹ, phù hợp cho những buổi gặp gỡ trang trọng."},
-  {"id":5,"name":"Áo dài nam đỏ thêu rồng","price":2990000,"image":"/assets/sac-viet/editorial-hoi-an.png","category":"Nam","stock":8,"description":"Áo dài nam sắc đỏ với điểm thêu rồng tinh tế, dành cho những ngày lễ đặc biệt."},
+  {"id":5,"name":"Áo dài nam đỏ thêu rồng","price":2990000,"image":"/assets/sac-viet/ao-dai-nam-do.png","category":"Nam","stock":8,"description":"Áo dài nam sắc đỏ với điểm thêu rồng tinh tế, dành cho những ngày lễ đặc biệt."},
   {"id":6,"name":"Túi xách lục bình đan","price":1590000,"image":"/assets/sac-viet/tui-luc-binh.png","category":"Phụ kiện","stock":2,"description":"Túi xách thủ công từ sợi lục bình đan, mang nét mộc mạc của làng nghề Việt."}
 ]

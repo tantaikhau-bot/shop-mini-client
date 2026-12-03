@@ -1,12 +1,12 @@
 const catalog = [
   {id:1,gender:"Nữ",type:"Áo dài",name:"Áo dài đỏ",price:890000,image:"https://images.unsplash.com/photo-1700548160116-5243e1bb36fa?auto=format&fit=crop&w=900&q=88",badge:"Mới"},
   {id:2,gender:"Nữ",type:"Áo dài",name:"Áo dài cách tân xanh ngọc",price:1890000,image:"https://lamia.com.vn/storage/so-mi/huy08894.jpg",badge:"Bán chạy",sale:15},
-  {id:3,gender:"Nam",type:"Áo dài",name:"Áo dài nam xanh hoa văn",price:1290000,image:"https://i.etsystatic.com/39493965/r/il/30226d/6577983091/il_800x800.6577983091_f1qf.jpg",badge:"Mới"},
+  {id:3,gender:"Nam",type:"Áo dài nam",name:"Áo dài nam xanh hoa văn",price:1290000,image:"assets/sac-viet/ao-dai-nam-xanh.png",badge:"Mới"},
   {id:4,gender:"Nữ",type:"Áo dài",name:"Áo dài đen tay voan",price:1190000,image:"https://i.vietgiaitri.com/2024/10/31/ao-dai-cach-tan-phong-cach-moi-cua-phu-nu-hien-dai-706-7305699.webp",sale:20},
-  {id:5,gender:"Nam",type:"Áo dài",name:"Áo dài nam đỏ thêu rồng",price:2990000,image:"https://aodaius.com/cdn/shop/files/red_1_bd50fe1d-68af-4be4-9f26-0c62685b30ae_1024x.jpg?v=1725517987",badge:"Bán chạy"},
+  {id:5,gender:"Nam",type:"Áo dài lễ phục",name:"Áo dài nam đỏ thêu rồng",price:2990000,image:"assets/sac-viet/ao-dai-nam-do.png",badge:"Bán chạy"},
   {id:6,gender:"Phụ kiện",type:"Túi xách",name:"Túi xách lục bình đan",price:1590000,image:"https://comaycraft.com.vn/cdn/shop/files/CoMay7th5190-scaled_f3ada5a8-6ef9-4fb9-bc92-83fa6a7f6132.jpg?v=1760286675",sale:10},
   {id:7,gender:"Nữ",type:"Áo dài",name:"Áo dài đỏ cổ cao",price:1590000,image:"https://images.unsplash.com/photo-1700548160116-5243e1bb36fa?auto=format&fit=crop&w=900&q=88",sale:30},
-  {id:8,gender:"Nam",type:"Áo dài",name:"Áo dài nam đỏ khăn đóng",price:2390000,image:"https://bizweb.dktcdn.net/100/236/196/products/ao-dai-khan-dong-1.jpg?v=1586838954913"}
+  {id:8,gender:"Nam",type:"Khăn đóng",name:"Áo dài nam đỏ khăn đóng",price:2390000,image:"https://bizweb.dktcdn.net/100/236/196/products/ao-dai-khan-dong-1.jpg?v=1586838954913"}
 ];
 const money = value => `${value.toLocaleString("vi-VN")}đ`;
 const get = key => JSON.parse(localStorage.getItem(key) || "[]");
