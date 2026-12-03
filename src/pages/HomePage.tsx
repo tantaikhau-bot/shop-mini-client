@@ -1,0 +1,8 @@
+import { useEffect, useState } from "react";
+import { Link } from "react-router";
+import type { Product } from "../data/products";
+import { getProducts } from "../services/productService";
+import { filterProducts, getCategories, type SortOrder } from "../utils/product";
+import ProductList from "../components/ProductList";
+import SearchBar from "../components/SearchBar";
+export default function HomePage() { const [products, setProducts] = useState<Product[]>([]); const [loading, setLoading] = useState(true); const [error, setError] = useState(""); const [keyword, setKeyword] = useState(""); const [category, setCategory] = useState(""); const [sort, setSort] = useState<SortOrder | "">(""); useEffect(() => { getProducts().then(setProducts).catch((err: Error) => setError(err.message)).finally(() => setLoading(false)); }, []); if (loading) return <p className="container status">Đang tải những thiết kế mới...</p>; if (error) return <p className="container status error">{error}</p>; const visible = filterProducts(products, { keyword, category: category || undefined, sort: sort || undefined }); return <><section className="hero"><img src="/assets/sac-viet/ao-dai-ho-sen.png" alt="Người mẫu trong tà áo dài Việt Nam" /><div className="hero-copy"><p className="eyebrow">SẮC VIỆT · DẤU ẤN ĐƯƠNG ĐẠI</p><h1>Chạm nét<br />Việt Nam</h1><p>Những thiết kế hiện đại mang cảm hứng từ sắc màu, chất liệu và nhịp sống Việt.</p><Link className="button light-button" to="/category/Nữ">Khám phá ngay</Link></div></section><SearchBar keyword={keyword} category={category} sort={sort} categories={getCategories(products)} onKeywordChange={setKeyword} onCategoryChange={setCategory} onSortChange={setSort} /><ProductList title="Phong cách dành cho bạn" items={visible} /></>; }

@@ -1,0 +1,3 @@
+import { Link, NavLink } from "react-router";
+import { useCart } from "../hooks/useCart";
+export default function Header() { const { count } = useCart(); return <><div className="shipping-bar">Giao hàng miễn phí cho đơn từ 1.000.000đ <span>•</span> Đậm bản sắc Việt trong từng thiết kế</div><header className="site-header"><div className="container header-inner"><Link to="/" className="brand">SẮC <span>VIỆT</span></Link><nav aria-label="Điều hướng chính"><NavLink to="/" end>Trang chủ</NavLink><NavLink to="/category/Nữ">Nữ</NavLink><NavLink to="/category/Nam">Nam</NavLink><NavLink to="/category/Phụ%20kiện">Phụ kiện</NavLink><NavLink to="/about">Câu chuyện</NavLink></nav><Link to="/cart" className="cart-link">Giỏ hàng <b>{count}</b></Link></div></header></>; }

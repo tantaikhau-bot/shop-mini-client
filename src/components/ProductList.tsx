@@ -1,0 +1,3 @@
+import type { Product } from "../data/products";
+import ProductCard from "./ProductCard";
+export default function ProductList({ title, items }: { title: string; items: Product[] }) { if (!items.length) return <section className="container empty-state"><h2>Không tìm thấy sản phẩm</h2><p>Hãy thử từ khóa hoặc danh mục khác nhé.</p></section>; return <section className="container product-section"><div className="section-heading"><div><p className="eyebrow">TUYỂN CHỌN SẮC VIỆT</p><h2>{title}</h2></div><span>{items.length} thiết kế</span></div><div className="product-grid">{items.map((product) => <ProductCard key={product.id} product={product} />)}</div></section>; }
